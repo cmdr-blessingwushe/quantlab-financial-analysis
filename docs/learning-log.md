@@ -30,7 +30,12 @@ Profit: $200
 
 Final investment value: $1,200
 
-### Next Steps
-- Learn Python lists and dictionaries.
-- Practise loops and conditional statements.
-- Build a basic stock portfolio analyser.
+### What I've learnt
+
+## Portfolio calculations
+
+- Profit = (Current Price - Purchase Price) * Shares
+- Percentage Return = ((Current Price - Purchase Price) / Purchase Price) * 100
+- Original Investment = Purchase Price * Shares
+- Current Value = Current Price * Shares
+- Portfolio Return = ((Total Current Value - Total Investment) / Total Investment) * 100
